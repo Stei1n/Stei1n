@@ -28,7 +28,7 @@ Desarrollador Web Full Stack · enero a noviembre de 2026
 - **Fundación Ángel K’a.** Sitio web, citas, pacientes, historia clínica, notas firmadas, proformas y controles de acceso y auditoría con Supabase.
 - **[Bridge Markets](https://github.com/gestionscallaai-max/Bridge-Markets).** Portal de afiliados, campañas, comisiones y materiales de marketing. Adaptación a otros idiomas de más de 100 piezas con Gemini API.
 - **Inventarios y contabilidad.** Reportes de existencias, ventas y rotación, [integración con ContarERP](https://github.com/gestionscallaai-max/Contarerp) y cliente de Factus para pruebas de facturación en sandbox.
-- **Automatización y operación.** Messenger con n8n, despliegues en EasyPanel y documentación de operación y entrega.
+- **Despliegue y operación.** Despliegues en EasyPanel y documentación de operación y entrega.
 
 ### Otros trabajos
 
@@ -38,9 +38,11 @@ Desarrollador Web Full Stack · enero a noviembre de 2026
 
 ## Tecnologías
 
+Conocimientos básicos de n8n, con uso práctico muy limitado.
+
 - **Backend y datos** — TypeScript, JavaScript, Node.js, NestJS, Express, Python, FastAPI, PostgreSQL, MySQL, SQLite, Supabase y Drizzle ORM.
 - **Frontend y móvil** — React, Next.js, Angular, HTML, CSS y Capacitor.
-- **Integraciones y despliegue** — APIs REST, Meta Graph API, webhooks, n8n, Gemini API, Git, Docker, EasyPanel, Linux, Nginx y PM2.
+- **Integraciones y despliegue** — APIs REST, Meta Graph API, webhooks, Gemini API, Git, Docker, EasyPanel, Linux, Nginx y PM2.
 
 <details>
 <summary>English</summary>
