@@ -1,10 +1,10 @@
 # Dilan Espinosa
 
-**Desarrollador Backend y Full Stack · Facatativá, Colombia**
+**Desarrollador Backend · Facatativá, Colombia**
 
-Trabajo en desarrollo de software desde 2023. He desarrollado aplicaciones web, APIs e integraciones para atención al cliente, ventas, inventarios y gestión clínica. Mis principales herramientas son TypeScript, Node.js, React y PostgreSQL.
+Desarrollo APIs con Node.js, TypeScript y PostgreSQL. También uso Python y FastAPI para conectar aplicaciones de ventas, inventario y mensajería.
 
-Soy técnico en Programación de Software del SENA y estudio Ingeniería de Sistemas en UNIMINUTO. Estoy disponible para oportunidades Backend y Full Stack, especialmente remotas.
+Soy técnico en Programación de Software del SENA y estudio Ingeniería de Sistemas en UNIMINUTO. Estoy disponible para oportunidades Backend y Full Stack, en modalidad remota desde Colombia.
 
 [Portafolio](https://stei1n.github.io/) · [CV en español](https://stei1n.github.io/assets/CV_Dilan_Espinosa_Lara.pdf) · [LinkedIn](https://www.linkedin.com/in/dilan-estiben-espinosa-lara-531b90219/)
 
@@ -23,8 +23,8 @@ Soy técnico en Programación de Software del SENA y estudio Ingeniería de Sist
 
 Desarrollador Web Full Stack · enero a noviembre de 2026
 
-- **FarmaBot.** Atención por WhatsApp con IA, inventario y precios de PosCloud, lectura de recetas, pedidos, transferencia a vendedores y respaldos con pruebas de restauración.
-- **Mi Carriel.** Asistente comercial, conversaciones, pedidos y clientes, adaptadores para World Office y Baum, permisos y zonas de reparto.
+- **FarmaBot.** Conecté WhatsApp con PosCloud usando Python y FastAPI para consultar precios y existencias por bodega. Evité que los mensajes repetidos generaran pedidos duplicados y añadí la opción de hablar con un vendedor.
+- **Mi Carriel.** Integré Baum con World Office en TypeScript para sincronizar ventas y devoluciones. Escribí pruebas unitarias para la renovación de tokens y los reintentos sin duplicar facturas.
 - **Fundación Ángel K’a.** Sitio web, citas, pacientes, historia clínica, notas firmadas, proformas y controles de acceso y auditoría con Supabase.
 - **[Bridge Markets](https://github.com/gestionscallaai-max/Bridge-Markets).** Portal de afiliados, campañas, comisiones y materiales de marketing. Adaptación a otros idiomas de más de 100 piezas con Gemini API.
 - **Inventarios y contabilidad.** Reportes de existencias, ventas y rotación, [integración con ContarERP](https://github.com/gestionscallaai-max/Contarerp) y cliente de Factus para pruebas de facturación en sandbox.
@@ -38,7 +38,8 @@ Desarrollador Web Full Stack · enero a noviembre de 2026
 
 ## Tecnologías
 
-Conocimientos básicos de n8n, con uso práctico muy limitado.
+- **IA para desarrollo** — ChatGPT, Claude, Gemini, Codex y Google Antigravity.
+- **Pruebas** — Postman y pruebas unitarias.
 
 - **Backend y datos** — TypeScript, JavaScript, Node.js, NestJS, Express, Python, FastAPI, PostgreSQL, MySQL, SQLite, Supabase y Drizzle ORM.
 - **Frontend y móvil** — React, Next.js, Angular, HTML, CSS y Capacitor.
@@ -47,13 +48,13 @@ Conocimientos básicos de n8n, con uso práctico muy limitado.
 <details>
 <summary>English</summary>
 
-## Backend and Full Stack Developer
+## Backend Developer
 
-I have worked in software development since 2023, building web applications, APIs and integrations for customer support, sales, inventory and clinical management. My main tools are TypeScript, Node.js, React and PostgreSQL.
+I build APIs with Node.js, TypeScript and PostgreSQL. I also use Python and FastAPI to connect sales, inventory and messaging systems.
 
 At Scalla IA, I worked on FarmaBot, Mi Carriel, Fundación Ángel K’a and Bridge Markets, along with accounting integrations, deployments and backups. My personal projects include PixelAula, SportsIntel AI, WonderForge Kids and the architecture of a trading automation pilot.
 
-I hold a Software Programming Technician qualification from SENA and study Systems Engineering at UNIMINUTO. I am available for Backend and Full Stack opportunities, especially remote roles.
+I hold a Software Programming Technician qualification from SENA and study Systems Engineering at UNIMINUTO. I am available for Backend and Full Stack opportunities, working remotely from Colombia.
 
 [Explore my portfolio in Spanish and English](https://stei1n.github.io/)
 
